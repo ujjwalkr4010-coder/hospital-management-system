@@ -1,0 +1,27 @@
+# ===== Maven build output =====
+target/
+*.class
+
+# ===== IDE files =====
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# ===== macOS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Temp files =====
+*.tmp
+*.bak
+
+# ===== Sensitive config (update before committing) =====
+# hibernate.cfg.xml is included intentionally for academic project
+# Remove this comment and add it here if deploying to production
